@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dark Books Universe (DBU)</title>
+<meta name="description" content="DBU is an independent comic universe of dark, separate worlds. Start with SHADE.">
+<meta property="og:title" content="Dark Books Universe">
+<meta property="og:description" content="An independent comic universe of dark, separate worlds.">
+<meta property="og:image" content="img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="#top">DBU<b>.</b></a>
+  <button class="burger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  <nav id="menu"><a href="#featured">Featured</a><a href="#comics">Comics</a><a href="#trailer">Trailer</a><a href="#characters">Characters</a><a href="#news">News</a><a href="#media">Media</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <img class="bg" src="img/hero.jpg" alt="" onerror="this.remove()">
+  <div class="wrap">
+    <h1>Dark Books<br>Universe</h1>
+    <p>An independent universe of dark, separate worlds. Original stories, one page at a time.</p>
+    <a class="btn red" href="#characters">Explore the universe</a><a class="btn" href="#trailer">Watch the teaser</a>
+  </div>
+</section>
+
+<section id="featured"><div class="wrap feat">
+  <div class="cover" role="img" aria-label="SHADE issue 1 cover"><img src="img/shade-01.jpg" alt="" onerror="this.remove()">SHADE #01</div>
+  <div>
+    <h2>SHADE #01: The Last Shadow</h2>
+    <p class="muted">Blackbridge has never been clean. Nick Garcia knows it never will be, so he does the only thing left: he makes the city bleed less.</p>
+    <a class="btn red" href="#comics">See all comics</a>
+  </div>
+</div></section>
+
+<section id="comics"><div class="wrap"><h2>Comics</h2><div class="rail" id="rail"></div></div></section>
+
+<section id="trailer"><div class="wrap"><h2>Trailer</h2>
+  <div class="video" id="video"><button class="btn red" id="play">Play teaser</button></div>
+</div></section>
+
+<section id="characters"><div class="wrap"><h2>Characters</h2>
+  <p class="muted" style="margin-bottom:22px">Pick a character to see their comics.</p>
+  <div class="grid" id="cards"></div>
+  <div id="out" aria-live="polite"></div>
+</div></section>
+
+<section id="news"><div class="wrap"><h2>News</h2><div class="news">
+  <article><time>December 2026</time><h3>SHADE #01 is in production</h3><p class="muted">The first pages are drawn. Follow along as the issue comes together.</p></article>
+  <article><time>December 2026</time><h3>The universe takes shape</h3><p class="muted">Separate worlds, new heroes, and a few secrets hidden in every comic.</p></article>
+  <article><time>Coming soon</time><h3>Your news here</h3><p class="muted">Release dates and behind-the-scenes posts will appear here.</p></article>
+</div></div></section>
+
+<section id="media"><div class="wrap"><h2>Media</h2><div class="media" id="gallery"></div></div></section>
+</main>
+
+<footer><div class="wrap">
+  <h2 style="margin-bottom:6px">Get new pages first</h2>
+  <p class="muted">One short email when a new page or comic is out.</p>
+  <form id="news-form"><input type="email" required placeholder="Your email" aria-label="Email address"><button class="btn red">Join the list</button></form>
+  <p class="muted" id="msg" role="status"></p>
+  <p class="small"><a href="#">Instagram</a> &nbsp; <a href="#">YouTube</a> &nbsp; <a href="#">X</a><br>&copy; 2026 Dark Books Universe. A DBU story.</p>
+</div></footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
